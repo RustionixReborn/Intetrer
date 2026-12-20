@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "mods": [
+    {
+      "file": "jei-1.21.1-forge-19.0.0.jar",
+      "url": "https://example.com/mods/jei-1.21.1-forge-19.0.0.jar"
+    },
+    {
+      "file": "mca-reborn-1.21.1-1.0.0.jar",
+      "url": "https://example.com/mods/mca-reborn-1.21.1-1.0.0.jar"
+    }
+  ]
+}
