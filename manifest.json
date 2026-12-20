@@ -2,16 +2,16 @@
   "version": "1.0",
   "mods": [
     {
-      "file": "immersive_paintings-neoforge-1.21.1-0.8.2.jar",
-      "url": "https://minecraft-inside.ru/download/567494/"
+      "file": "immersive_paintings-forge-1.20.1-0.8.2.jar",
+      "url": "https://minecraft-inside.ru/download/491888/"
     },
     {
       "file": "New-Sim-U-Kraft-2.3.1-forge-1.20.1.jar",
       "url": "https://www.dropbox.com/scl/fi/ega4mn97vnuihoy3y7wyg/simukraft-1.1.0-fix-v1-1.20.1.jar?rlkey=szjh8q0smx2rc7fyggfqx8st6&st=b2js4qjf&dl=1"
     },
     {
-      "file": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
-      "url": "https://www.dropbox.com/scl/fi/ztcrr8js7jwg40bexfyq4/New-Sim-U-Kraft-2.3.1-neoforge-1.21.1.jar?rlkey=6bzbh09lvso7kl5l3353ssl19&st=w72ses4v&dl=1"
+      "file": "ldlib2-forge-1.20.1-2.2.52-all.jar",
+      "url": "https://www.dropbox.com/scl/fi/3fuq8sv0whjqti1r4rw9i/ldlib-forge-1.20.1-1.0.52.a.jar?rlkey=eot7w2u0tfa8qwz6g7vgckrh9&st=k659kxb4&dl=1"
     }
   ]
 }
