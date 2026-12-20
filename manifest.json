@@ -2,12 +2,16 @@
   "version": "1.0",
   "mods": [
     {
-      "file": "jei-1.21.1-forge-19.0.0.jar",
-      "url": "https://example.com/mods/jei-1.21.1-forge-19.0.0.jar"
+      "file": "immersive_paintings-neoforge-1.21.1-0.8.2.jar",
+      "url": "https://minecraft-inside.ru/download/567494/"
     },
     {
-      "file": "mca-reborn-1.21.1-1.0.0.jar",
-      "url": "https://example.com/mods/mca-reborn-1.21.1-1.0.0.jar"
+      "file": "New-Sim-U-Kraft-2.3.1-neoforge-1.21.1.jar",
+      "url": "https://www.dropbox.com/scl/fi/fvsk073jcscdlzsr24zwu/ldlib2-neoforge-1.21.1-2.2.52-all.jar?rlkey=ung6a16m3k6z5cai429r2uide&st=xbqqrcve&dl=1"
+    },
+    {
+      "file": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+      "url": "https://www.dropbox.com/scl/fi/ztcrr8js7jwg40bexfyq4/New-Sim-U-Kraft-2.3.1-neoforge-1.21.1.jar?rlkey=6bzbh09lvso7kl5l3353ssl19&st=w72ses4v&dl=1"
     }
   ]
 }
