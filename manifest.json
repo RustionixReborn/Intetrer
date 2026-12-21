@@ -2,24 +2,16 @@
   "version": "1.0",
   "mods": [
     {
-      "file": "immersive_paintings-forge-1.20.1-0.8.2.jar",
-      "url": "https://www.dropbox.com/scl/fi/sqhwo1p8p6only5no17cx/immersive_paintings-0.6.13-1.20.1-forge.jar?rlkey=ziopx2g7663btkatfv9ri9vtk&st=751rhw5y&dl=1"
+      "file": "simplyspeakers-forge-1.20.1-0.11.1.jar",
+      "url": "https://www.dropbox.com/scl/fi/00dj3faxkwwppdmi8nfeu/simplyspeakers-forge-1.20.1-0.11.1.jar?rlkey=01y8bur010cf6ouidy6t8tfct&st=65bw12sm&dl=1"
     },
     {
-      "file": "New-Sim-U-Kraft-2.3.1-forge-1.20.1.jar",
-      "url": "https://www.dropbox.com/scl/fi/ega4mn97vnuihoy3y7wyg/simukraft-1.1.0-fix-v1-1.20.1.jar?rlkey=szjh8q0smx2rc7fyggfqx8st6&st=b2js4qjf&dl=1"
+      "file": "Vehicle-Unofficial-1.20.1.20260413.jar",
+      "url": "https://www.dropbox.com/scl/fi/n6l9qp46n4c0tngcrir6c/Vehicle-Unofficial-1.20.1.20260413.jar?rlkey=rh6cshwbazyiy65cqo1tk10nw&st=m1gens6q&dl=1"
     },
     {
-      "file": "ldlib2-forge-1.20.1-2.2.52-all.jar",
-      "url": "https://www.dropbox.com/scl/fi/3fuq8sv0whjqti1r4rw9i/ldlib-forge-1.20.1-1.0.52.a.jar?rlkey=eot7w2u0tfa8qwz6g7vgckrh9&st=k659kxb4&dl=1"
-    },
-    {
-      "file": "modernfix-forge-5.28.10-mc1.20.1.jar",
-      "url": "https://www.dropbox.com/scl/fi/zx8ima78abvcwsbwpfdhw/modernfix-forge-5.28.10-mc1.20.1.jar?rlkey=0bains96yzpewcjaknzeky9a0&st=7ec0ss87&dl=1"
-    },
-    {
-      "file": "FerrityCore.jar",
-      "url": "https://www.dropbox.com/scl/fi/xt4u5077tl666js2li66m/ferritecore-6.0.1-forge-1.20.1.jar?rlkey=f69y81ibvvwy90favjh5wef7v&st=m8c1fgk2&dl=1"
+      "file": "travelersrailways-1.6.28-1.20.1.jar",
+      "url": "https://www.dropbox.com/scl/fi/da2ntu764grki433ec2zy/travelersrailways-1.6.28-1.20.1.jar?rlkey=5s348h72135rfvwm10cmxnzrv&st=goj4vshb&dl=1"
     }
   ]
 }
