@@ -2,20 +2,20 @@
   "version": "1.0",
   "mods": [
     {
-      "file": "simplyspeakers-forge-1.20.1-0.11.1.jar",
-      "url": "https://www.dropbox.com/scl/fi/00dj3faxkwwppdmi8nfeu/simplyspeakers-forge-1.20.1-0.11.1.jar?rlkey=01y8bur010cf6ouidy6t8tfct&st=65bw12sm&dl=1"
+      "file": "openui-mc-forge-1.20.1-0.0.20",
+      "url": "https://www.dropbox.com/scl/fi/gew0b3yuzv5wzf6gpjitp/openui-mc-forge-1.20.1-0.0.20.jar?rlkey=jxz98quya45aiapozk8g2y1qm&st=o7lqm9kw&dl=1"
     },
     {
-      "file": "Vehicle-Unofficial-1.20.1.20260413.jar",
-      "url": "https://www.dropbox.com/scl/fi/n6l9qp46n4c0tngcrir6c/Vehicle-Unofficial-1.20.1.20260413.jar?rlkey=rh6cshwbazyiy65cqo1tk10nw&st=m1gens6q&dl=1"
+      "file": "packetweave-forge-1.20.1-0.1.5.jar",
+      "url": "https://www.dropbox.com/scl/fi/lx49etqa6vstxqrl26htt/packetweave-forge-1.20.1-0.1.5.jar?rlkey=3ljeowngi85uf0948tozx3ryp&st=79d1kb0f&dl=1"
     },
     {
-      "file": "travelersrailways-1.6.28-1.20.1.jar",
-      "url": "https://www.dropbox.com/scl/fi/da2ntu764grki433ec2zy/travelersrailways-1.6.28-1.20.1.jar?rlkey=5s348h72135rfvwm10cmxnzrv&st=goj4vshb&dl=1"
+      "file": "architectury-9.2.14-forge.jar",
+      "url": "https://www.dropbox.com/scl/fi/zn46rij6b8lyasj68dlmf/architectury-9.2.14-forge.jar?rlkey=26wgmi4159hh4lif8b8drjrmb&st=qp3mv2ps&dl=1"
     },
     {
-      "file": "farmer-delight-1-20-1.jar",
-      "url": "https://www.dropbox.com/scl/fi/nncypme9vtu400yiyb0yp/FarmersDelight-1.20.1-1.3.4.jar?rlkey=iytevr3afihfbjg7f6vbdckej&st=0ljgdeye&dl=1"
+      "file": "Patchouli-1.20.1-85-FORGE.jar",
+      "url": "https://www.dropbox.com/scl/fi/r1z790smirqw95g46ilgz/Patchouli-1.20.1-85-FORGE.jar?rlkey=vsqdgired90ebb4dm1yjrzre6&st=zj8uhhp6&dl=1"
     }
   ]
 }
